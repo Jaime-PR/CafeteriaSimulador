@@ -29,7 +29,7 @@ namespace CafeteriaSimulador
 
         public BebidaFria(string _nombre, string _tamaño, int _cantHielos, float _precio) : base(_nombre, _tamaño, _precio)
         {
-            CantHielos = _cantHielos;
+            canHielos = _cantHielos;
         }
 
         public override string Preparar()

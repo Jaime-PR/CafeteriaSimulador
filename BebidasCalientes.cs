@@ -18,7 +18,7 @@ namespace CafeteriaSimulador
 
         public BebidaCaliente(string _nombre, string _tamaño, float _temperatura, float _precio) : base(_nombre, _tamaño, _precio)
         {
-            Temperatura = _temperatura;
+            temperatura = _temperatura;
         }
 
         public override string Preparar()

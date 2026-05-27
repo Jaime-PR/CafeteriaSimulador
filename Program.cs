@@ -33,7 +33,7 @@ namespace CafeteriaSimulador
             {
                 total = total + bebida.precio;
             }
-            Console.WriteLine("El total a pagar es> " + total);
+            Console.WriteLine("El total a pagar es: $" + total);
 
             Console.ReadKey();
         }
