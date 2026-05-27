@@ -11,7 +11,7 @@ namespace CafeteriaSimulador
         static void Main(string[] args)
         {
             List<Bebida> pedido = new List<Bebida>();
-            pedido.Add(new BebidaCaliente("Cafe americacno", "Grande", 90.5f, 45.00f));
+            pedido.Add(new BebidaCaliente("Cafe Americacno", "Grande", 90.5f, 45.00f));
             pedido.Add(new BebidaCaliente("Capuchino", "Mediano", 75.0f, 40.0f));
             pedido.Add(new BebidaCaliente("Expresso", "Chico", 100.0f, 45.0f));
             pedido.Add(new BebidaFria("Frappe Capuchino", "Mediano", 5, 60.00f));
@@ -21,9 +21,9 @@ namespace CafeteriaSimulador
             {
                 Console.WriteLine(bebida.Preparar());
 
-                if (bebida is BebidaCaliente caliente && caliente.temperatura > 80)
+                if (bebida is BebidaCaliente caliente && caliente.temperatura > 88)
                 {
-                    Console.WriteLine("Bebida Caliente, cuidado");
+                    Console.WriteLine("[!] ADVERTENCIA: ¡Cuidado, bebida muy caliente!");
                 }
 
             }

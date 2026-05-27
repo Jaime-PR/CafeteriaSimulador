@@ -23,7 +23,7 @@ namespace CafeteriaSimulador
 
         public override string Preparar()
         {
-            return "Se esta preparando un : " + Nombre + " Caliente, a la temperatura de: " + Temperatura + ", Tamaño : " + Tamano;
+            return "Se esta preparando un : " + Nombre + " Caliente, a la temperatura de: " + Temperatura + ", Tamaño : " + Tamano + ", Precio: " + precio;
         }
     }
 }

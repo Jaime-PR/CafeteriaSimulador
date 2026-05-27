@@ -49,14 +49,14 @@ namespace CafeteriaSimulador
 
         public Bebida(string _nombre, string _tamano, float _precio)
         {
-            this.Nombre = _nombre;
-            this.Tamano = _tamano;
-            this.Precio = _precio;
+            this.nombre = _nombre;
+            this.tamano = _tamano;
+            this.precio = _precio;
         }
 
         public virtual string Preparar()
         {
-            return "Se esta preparando un : " + Nombre + ", Tamño : " + Tamano;
+            return "Se esta preparando un : " + Nombre + ", Tamaño : " + Tamano;
         }
 
         public void Descuento(float descuento)

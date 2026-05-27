@@ -34,7 +34,7 @@ namespace CafeteriaSimulador
 
         public override string Preparar()
         {
-            return "Se esta preparando un : " + Nombre + " Helado, con la cantidad de : " + CantHielos + " cubos de hielo, Tamaño : " + Tamano;
+            return "Se esta preparando un : " + Nombre + " Helado, con la cantidad de : " + CantHielos + " cubos de hielo, Tamaño : " + Tamano + ", Precio: " + precio;
         }
     }
 }
